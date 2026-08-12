@@ -1,0 +1,6 @@
+{
+  "name": "Flamingo",
+  "description": "Next-Gen AI Messenger with AI Copilot, Voice Assistant, Real-time translation, Statuses, WebRTC Calls UI, and PIN lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
